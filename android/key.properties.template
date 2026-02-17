@@ -1,0 +1,8 @@
+# Android Signing Configuration
+# IMPORTANT: Keep this file secure and never commit it to version control!
+# Replace the placeholder values below with your actual keystore passwords
+
+storePassword=YOUR_KEYSTORE_PASSWORD_HERE
+keyPassword=YOUR_KEY_PASSWORD_HERE
+keyAlias=upload
+storeFile=app/upload-keystore.jks
